@@ -1,157 +1,170 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
-header {
-    height: 80px;
-    background-color: #ea53fe;
-
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-
-
-    padding: 0 80px;
-
+body{
+    font-family: Arial, Helvetica, sans-serif;
 }
 
-nav {
-    display: flex;
-    gap: 40px;
+/* HEADER */
+
+header{
+    min-height:80px;
+    background-color:#ea53fe;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:0 5%;
+    flex-wrap:wrap;
 }
 
-.logo img {
-    margin-top: 30px;
+nav{
+    display:flex;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.logo img{
+    width:100px;
 }
 
 nav a{
-    color: white;
-    font-size: 20px;
-}
-nav a:hover {
-    opacity: 0.7;
-    transition: opacity 0.5s ease-in-out;
+    color:white;
+    font-size:20px;
+    text-decoration:none;
 }
 
-button {
-    height: 50px;
-    width: 100px;
-    border-radius: 10px;
-
-    background-color: #ffe100;
-}
-button:hover{
-    background-color: #feed67;
+nav a:hover{
+    opacity:0.7;
+    transition:opacity 0.5s ease-in-out;
 }
 
-.button font{
-    font-size: 15px;
-}
-
-/* Welcome card*/
-
-.card-welcome {
-    height: 600px;
-    width: 100%;
-    background-image: url(images/class.jpeg);
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-}
-
-.card-title {
-    color: white;
-    font-size: 50px;
-}
-
-.card-text {
-    color: white;
-    margin-top: 20px;
-    font-size: 20px;
-}
-
-.card-welcome button {
-    width: 200px;
-    margin-top: 20px;
-}
-
-.elements {
-    padding-left: 10%;
-    padding-top: 8%;
-    gap: 50px;
-}
-
-/* Games card*/
-.card-games {
-    height: 600px;
-    width: 100%;
-    background-image: url(images/games1.jpeg);
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-}
-
-.card-games button {
-    width: 300px;
-    margin-top: 20px;
-}
-
-/* info card*/
-.card-info {
-    height: 600px;
-    width: 100%;
-    background-image: url(images/bg1.jpg);
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-
-    display: flex;
-    gap: 20%;
-
-    justify-content: center;
-}
-
-.card-study{
-    margin-top: 150px;
-    margin-left: 100px;
-}
-
-.card-study button{
-    margin-top: 20px;
-}
-
-.card-study button {
-    width: 300px;
-}
-
-.card-tech{
-    margin-top: 150px;
-    margin-right: 100px;
-}
-
-.card-tech button{
-    margin-top: 20px;
-}
-
-/* footer */
-footer {
-    height: 80px;
-    background-color: #ea53fe;
-
-    display: flex;
-    align-items: center;
-
-    padding: 20px 30px 20px;
-    gap: 60%;
-}
-
-footer button{
-    width:50px;
+button{
     height:50px;
+    width:100px;
+    border-radius:10px;
     border:none;
-    background-color:transparent;
+    background-color:#ffe100;
+    cursor:pointer;
+}
+
+button:hover{
+    background-color:#feed67;
+}
+
+/* WELCOME CARD */
+
+.card-welcome{
+    min-height:600px;
+    width:100%;
+
+    background-image:url(images/class.jpeg);
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+}
+
+.elements{
+    padding-left:10%;
+    max-width:700px;
+}
+
+.card-title{
+    color:white;
+    font-size:50px;
+}
+
+.card-text{
+    color:white;
+    margin-top:20px;
+    font-size:20px;
+}
+
+.card-welcome button{
+    width:200px;
+    margin-top:20px;
+}
+
+/* GAMES CARD */
+
+.card-games{
+    min-height:600px;
+    width:100%;
+
+    background-image:url(images/games1.jpeg);
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+}
+
+.card-games button{
+    width:300px;
+    margin-top:20px;
+}
+
+/* INFO CARD */
+
+.card-info{
+    min-height:600px;
+    width:100%;
+
+    background-image:url(images/bg1.jpg);
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:100px;
+
+    padding:40px;
+    flex-wrap:wrap;
+}
+
+.card-study,
+.card-tech{
+    max-width:400px;
+}
+
+.card-study button,
+.card-tech button{
+    width:300px;
+    margin-top:20px;
+}
+
+/* FOOTER */
+
+footer{
+    min-height:80px;
+    background-color:#ea53fe;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:20px 5%;
+    flex-wrap:wrap;
+}
+
+footer p{
+    color:white;
+}
+
+.icons{
+    display:flex;
+    gap:30px;
 }
 
 .social-icon{
@@ -159,24 +172,81 @@ footer button{
     height:50px;
 
     border:none;
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    background-color:transparent;
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
 }
 
 .wk-icon{
-    background-image: url(images/wk.png);
+    background-image:url(images/wk.png);
 }
 
 .instagram-icon{
-    background-image: url(images/instagram.avif);
+    background-image:url(images/instagram.avif);
 }
 
 .youtube-icon{
-    background-image: url(images/youtube.png);
+    background-image:url(images/youtube.png);
 }
 
-.icons {
-    display: flex;
-    gap: 30px;
+/* TABLET */
+
+@media (max-width:900px){
+
+    nav{
+        gap:20px;
+    }
+
+    .card-title{
+        font-size:36px;
+    }
+
+    .card-text{
+        font-size:18px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width:600px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+        padding:20px;
+    }
+
+    nav{
+        flex-direction:column;
+        align-items:center;
+        gap:10px;
+    }
+
+    .card-title{
+        font-size:28px;
+    }
+
+    .card-text{
+        font-size:16px;
+    }
+
+    .card-info{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    button{
+        width:100%;
+        max-width:250px;
+    }
+
+    footer{
+        flex-direction:column;
+        text-align:center;
+        gap:20px;
+    }
+
 }
